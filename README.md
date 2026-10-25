@@ -1,57 +1,48 @@
-<!-- HERO BANNER -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00ffe7&height=180&section=header&text=ANMOL%20SRIVASTAVA&fontSize=40&fontColor=0a0a0a&fontAlignY=38&desc=Game%20Dev%20·%203D%20Artist%20·%20Builder%20·%20AI%20Explorer&descAlignY=58&descColor=0a0a0a&animation=fadeIn" />
-
-</div>
-
----
-
-## 💫 About Me-
-
-🔭 Working on a Game  
-🎮 Game Developer (Godot)  
-🎨 Aspiring Graphic Designer & Blender 3D Artist  
-⚙️ Tools: Godot, Blender, Photopea  
-🧠 Focus: Game Mechanics, UI/UX, 3D Design  
-🌌 Interested in Space & Creative Technologies  
-📚 Continuously Learning & Building Projects  
-
----
-
-## 🌐 Socials
-
-[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/kindujjwal.bsky.social)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kindujjwal)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anmol-srivastava-535125346)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Anmolity)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Ujjwal_2449)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/Atromost)
-[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/Atromost)
-
----
-
-## 💻 Tech Stack
-
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![Photopea](https://img.shields.io/badge/Photopea-18A497?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github)
-
----
-
-## 📊 GitHub Stats
+## Maintainer on duty
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Atromost&theme=tokyonight&hide_border=true" />
-<br><br>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Atromost&theme=tokyonight" />
-<br><br>
-
+  <img src="https://www.gitskins.com/api/section/hero?username=kindujjwal&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F190069543%3Fu%3D4f079d9bb960522a23b6efcf179ebdf10c33730b%26v%3D4" alt="kindujjwal hero visual" />
 </p>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00ffe7&height=100&section=footer" />
-</div>
+
+**Anmol Srivastava** · Frontend or full-stack engineer
+
+## Why I maintain
+
+> Small YouTube creator and aspiring game programmer. Creating with limited equipment but unlimited passion. Currently a student
+
+- 🌐 [Website](https://anmolsrivastava.itch.io/)
+- 👥 **5** followers · **13** following
+
+**Open to:** thoughtful collaboration and useful open source
+
+## Repositories I look after
+
+- [TaskKar](https://github.com/Kindujjwal/TaskKar) — JavaScript · 3 stars
+- [machchar-wali-raat](https://github.com/Kindujjwal/machchar-wali-raat) — GDScript · 3 stars
+- [Atromost](https://github.com/Kindujjwal/Atromost) — open source · 3 stars
+- [Tantrix](https://github.com/Kindujjwal/Tantrix) — HTML · 3 stars
+- [Quacner](https://github.com/Kindujjwal/Quacner) — CSS · 1 stars
+
+## Contribution log
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=kindujjwal&theme=neon" alt="kindujjwal contribution activity" />
+</p>
+
+## Tools of the trade
+
+<p><code>kindujjwal@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=kindujjwal&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F190069543%3Fu%3D4f079d9bb960522a23b6efcf179ebdf10c33730b%26v%3D4" alt="kindujjwal stack visual" />
+</p>
+
+## Come contribute
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=kindujjwal&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F190069543%3Fu%3D4f079d9bb960522a23b6efcf179ebdf10c33730b%26v%3D4" alt="kindujjwal social visual" />
+</p>
+
+<a href="https://github.com/kindujjwal">GitHub</a> · <a href="https://anmolsrivastava.itch.io/">Website</a> · <a href="https://x.com/Ujjwal_2449">X</a>
+
+<p align="center"><sub>Anmol Srivastava · <a href="https://www.gitskins.com/readme-generator?template=community-maintainer-s-desk-rgmn">Maintainer&#39;s Desk</a> template by <a href="https://www.gitskins.com/templates">GitSkins</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
