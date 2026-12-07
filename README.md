@@ -17,11 +17,8 @@
 
 ## Repositories I look after
 
-- [TaskKar](https://github.com/Kindujjwal/TaskKar) — JavaScript · 3 stars
 - [machchar-wali-raat](https://github.com/Kindujjwal/machchar-wali-raat) — GDScript · 3 stars
-- [Atromost](https://github.com/Kindujjwal/Atromost) — open source · 3 stars
 - [Tantrix](https://github.com/Kindujjwal/Tantrix) — HTML · 3 stars
-- [Quacner](https://github.com/Kindujjwal/Quacner) — CSS · 1 stars
 
 ## Contribution log
 
